@@ -1,6 +1,10 @@
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
+[Home](#headers) 
+[Requirements](#requirements)  
+[Flashing the Pi](#Flashing the Pi)  
+[Home](#headers)  
+[Home](#headers)  
+ 
 ...snip...    
 <a name="headers"/>
 ## Headers
