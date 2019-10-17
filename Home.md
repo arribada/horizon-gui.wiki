@@ -1,8 +1,8 @@
 ##### Table of Contents  
-[Home]
-[Requirements] 
-[Flashing the Pi]
-[Connecting to your Pi over SSH]  
+[Home](#Home)
+[Requirements](#Requirements)
+[Flashing the Pi](#Flashing the Pi)
+[Connecting to your Pi over SSH](Connecting to your Pi over SSH)
 [Home] 
  
 ...snip...    
