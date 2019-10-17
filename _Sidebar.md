@@ -6,7 +6,7 @@
 * [Temporarily regaining internet access][internet]
 * [Pushing files to the Pi][filestopi]
 * [Updating the backend tools][backendtools]
-* [Updating the GUI][udpateGUI]
+* [Updating the GUI][updateGUI]
 * [Updating SCUTE][updateSCUTE]
 * [Creating a Raspberry Pi image][piimage]
 * [Versioning][versioning]
