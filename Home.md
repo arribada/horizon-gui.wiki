@@ -1,14 +1,3 @@
-##### Table of Contents  
-[Home](#Home)
-[Requirements](#Requirements)
-[Flashing the Pi](#Flashing the Pi)
-[Connecting to your Pi over SSH](Connecting to your Pi over SSH)
-[Home] 
- 
-...snip...    
-<a name="headers"/>
-## Headers
-
 Welcome to the horizon-gui wiki!
 
 This tool allows Arribada Horizon biologging tags to be configured, modified and, inspected. It is based around a captive portal which redirects all traffic to a custom Flask server using the SCUTE library.
