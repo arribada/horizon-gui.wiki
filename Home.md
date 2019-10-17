@@ -1,6 +1,6 @@
 ##### Table of Contents  
 [Home](#headers) 
-[Requirements](#requirements)  
+(#requirements)  
 [Flashing the Pi](#Flashing the Pi)  
 [Home](#headers)  
 [Home](#headers)  
