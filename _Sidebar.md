@@ -1,7 +1,11 @@
 # Table of Contents
-* [home]: https://github.com/arribada/horizon-gui/wiki
-* [requirements]: https://github.com/arribada/horizon-gui/wiki/Requirements
-* [usermanual]: https://github.com/myproject/wiki/User-manual[Home](
+* [Home][home]
+* [Requirements][requirements]
+* [Flashing the Pi][flashpi]
+
+[home]: https://github.com/arribada/horizon-gui/wiki
+[requirements]: https://github.com/arribada/horizon-gui/wiki/Requirements
+[flashpi]: https://github.com/arribada/horizon-gui/wiki/Flashing-the-Pi
 
 
 * [Home]:https://github.com/arribada/horizon-gui/wiki
