@@ -1,9 +1,9 @@
 ##### Table of Contents  
-[Home](#headers) 
-(#requirements)  
-[Flashing the Pi](#Flashing the Pi)  
-[Home](#headers)  
-[Home](#headers)  
+[Home]
+[Requirements] 
+[Flashing the Pi]
+[Connecting to your Pi over SSH]  
+[Home] 
  
 ...snip...    
 <a name="headers"/>
