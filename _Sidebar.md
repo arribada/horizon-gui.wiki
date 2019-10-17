@@ -1,7 +1,8 @@
 # Table of Contents
-* [Home](
-* [Requirements][techdocs]
-* [User manual][usermanual]
+* [home]: https://github.com/arribada/horizon-gui/wiki
+* [requirements]: https://github.com/arribada/horizon-gui/wiki/Requirements
+* [usermanual]: https://github.com/myproject/wiki/User-manual[Home](
+
 
 * [Home]:https://github.com/arribada/horizon-gui/wiki
 * [Technical documentation][techdocs]
