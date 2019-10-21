@@ -20,6 +20,10 @@ The following software and hardware are required to set up a Raspberry Pi with t
 * Monitor with HDMI in
 * USB keyboard
 
+### If direct connection cannot be obtained and wifi is needed, follow these instructions to connect pi over wifi:
+
+https://raspberrypihq.com/how-to-connect-your-raspberry-pi-to-wifi/ 
+
 ***
 
 ## Python tool/GUI requirements:
