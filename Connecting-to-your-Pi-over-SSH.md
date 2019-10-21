@@ -66,3 +66,24 @@ sudo raspi-config
 6. Navigate to `SSH` and press Enter.
 
 7. Accept changes, finish
+
+***
+### For a Linux machine
+***
+
+1. Attach the monitor, ethernet cable and keyboard into Pi **BEFORE** powering it on.
+
+2. Power on Pi.
+
+3. In terminal on the Linux machine type:
+
+```
+ssh pi@raspberrypi.local
+```
+4. Enter default login information:
+
+   _Username_: pi
+
+   _Password_: raspberry
+
+4. SSH is Enabled
